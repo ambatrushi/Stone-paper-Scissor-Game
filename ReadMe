@@ -1,0 +1,22 @@
+# Rock Paper Scissors — Rushi Ambat
+
+Small learning project. Plain HTML, CSS and JavaScript.  
+Click an icon to play. Score updates live.
+
+## Files
+- `index.html` — main page. :contentReference[oaicite:0]{index=0}  
+- `style.css` — styles. :contentReference[oaicite:1]{index=1}  
+- `app.js` — game logic. :contentReference[oaicite:2]{index=2}  
+- `images/` — icons for rock, paper, scissors (include these in the repo).
+
+## How it works (short)
+User clicks a choice. The script picks a random computer choice.  
+Scores and a message update after each round. See `app.js` for logic. :contentReference[oaicite:3]{index=3}
+
+## Local preview
+1. Open `index.html` in a browser.  
+2. Or run a simple static server (optional):
+```bash
+# Python 3
+python -m http.server 8000
+# then open http://localhost:8000
